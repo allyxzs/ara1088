@@ -1,0 +1,50 @@
+[
+  {
+    "name": "Av. Central — quadra 4",
+    "outages": 6,
+    "exposed_wiring": 3,
+    "vandalism": 2,
+    "age_years": 18,
+    "foot_traffic": 9
+  },
+  {
+    "name": "Passarela do Rio",
+    "outages": 4,
+    "exposed_wiring": 1,
+    "vandalism": 3,
+    "age_years": 12,
+    "foot_traffic": 7
+  },
+  {
+    "name": "Rua das Flores",
+    "outages": 2,
+    "exposed_wiring": 0,
+    "vandalism": 1,
+    "age_years": 6,
+    "foot_traffic": 5
+  },
+  {
+    "name": "Terminal Norte",
+    "outages": 4,
+    "exposed_wiring": 4,
+    "vandalism": 3,
+    "age_years": 22,
+    "foot_traffic": 10
+  },
+  {
+    "name": "Beco do Mercado",
+    "outages": 11,
+    "exposed_wiring": 2,
+    "vandalism": 6,
+    "age_years": 15,
+    "foot_traffic": 6
+  },
+  {
+    "name": "Praça da Matriz",
+    "outages": 1,
+    "exposed_wiring": 0,
+    "vandalism": 0,
+    "age_years": 4,
+    "foot_traffic": 8
+  }
+]
