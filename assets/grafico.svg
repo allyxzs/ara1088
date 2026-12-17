@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 460" font-family="sans-serif">
+<rect width="900" height="460" fill="#070b16"/>
+<text x="40" y="48" font-size="24" font-weight="bold" fill="#eef2ff">ARA 1088 · Public Lighting Guardian</text>
+<text x="40" y="76" font-size="14" fill="#9aa7c7">Risk score (0–100) by segment — demo data</text>
+<text x="40" y="126" font-size="15" fill="#eef2ff">Terminal Norte</text>
+<rect x="300" y="110" width="470" height="22" rx="11" fill="#ffffff" opacity="0.08"/>
+<rect x="300" y="110" width="470.0" height="22" rx="11" fill="#ff4757"/>
+<text x="786" y="126" font-size="15" font-weight="bold" fill="#ff4757">100</text>
+<text x="40" y="180" font-size="15" fill="#eef2ff">Beco do Mercado</text>
+<rect x="300" y="164" width="470" height="22" rx="11" fill="#ffffff" opacity="0.08"/>
+<rect x="300" y="164" width="470.0" height="22" rx="11" fill="#ff4757"/>
+<text x="786" y="180" font-size="15" font-weight="bold" fill="#ff4757">100</text>
+<text x="40" y="234" font-size="15" fill="#eef2ff">Av. Central — quadra 4</text>
+<rect x="300" y="218" width="470" height="22" rx="11" fill="#ffffff" opacity="0.08"/>
+<rect x="300" y="218" width="424.9" height="22" rx="11" fill="#ff4757"/>
+<text x="786" y="234" font-size="15" font-weight="bold" fill="#ff4757">90</text>
+<text x="40" y="288" font-size="15" fill="#eef2ff">Passarela do Rio</text>
+<rect x="300" y="272" width="470" height="22" rx="11" fill="#ffffff" opacity="0.08"/>
+<rect x="300" y="272" width="276.4" height="22" rx="11" fill="#ff6b6b"/>
+<text x="786" y="288" font-size="15" font-weight="bold" fill="#ff6b6b">59</text>
+<text x="40" y="342" font-size="15" fill="#eef2ff">Rua das Flores</text>
+<rect x="300" y="326" width="470" height="22" rx="11" fill="#ffffff" opacity="0.08"/>
+<rect x="300" y="326" width="109.0" height="22" rx="11" fill="#3ddc84"/>
+<text x="786" y="342" font-size="15" font-weight="bold" fill="#3ddc84">23</text>
+<text x="40" y="396" font-size="15" fill="#eef2ff">Praça da Matriz</text>
+<rect x="300" y="380" width="470" height="22" rx="11" fill="#ffffff" opacity="0.08"/>
+<rect x="300" y="380" width="77.1" height="22" rx="11" fill="#3ddc84"/>
+<text x="786" y="396" font-size="15" font-weight="bold" fill="#3ddc84">16</text>
+</svg>
